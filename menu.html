@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu | Stories Cafe</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">STORIES.</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#location">Visit</a>
+            </li>
+          </ul>
+        </div>
+        <div class="d-none d-lg-block">
+          <a href="order.html" class="btn btn-gold">Order Pickup</a>
+        </div>
+      </div>
+    </nav>
+
+    <header
+      class="menu-header text-center bg-black text-white d-flex align-items-end justify-content-center pb-5"
+      style="min-height: 40vh"
+    >
+      <div class="container">
+        <span class="text-gold text-uppercase letter-spacing-2 mb-2 d-block"
+          >Est. 2025</span
+        >
+        <h1
+          class="display-2 fw-bold"
+          style="font-family: 'Playfair Display', serif"
+        >
+          The Menu
+        </h1>
+        <p class="lead text-white-50">
+          Ceremonial Grade Matcha. Arabica Beans. Viral Pastries.
+        </p>
+      </div>
+    </header>
+
+    <div class="sticky-top bg-white border-bottom py-3">
+      <div
+        class="container d-flex justify-content-center gap-2 gap-md-3 overflow-auto"
+      >
+        <a
+          href="#most-ordered"
+          class="btn btn-sm btn-outline-dark rounded-pill px-4"
+          >Most Ordered</a
+        >
+        <a href="#brew" class="btn btn-sm btn-outline-dark rounded-pill px-4"
+          >Brew & Espresso</a
+        >
+        <a href="#matcha" class="btn btn-sm btn-outline-dark rounded-pill px-4"
+          >Matcha</a
+        >
+        <a
+          href="#refreshers"
+          class="btn btn-sm btn-outline-dark rounded-pill px-4"
+          >Refreshers</a
+        >
+        <a
+          href="#pastries"
+          class="btn btn-sm btn-outline-dark rounded-pill px-4"
+          >Pastries</a
+        >
+      </div>
+    </div>
+
+    <section id="most-ordered" class="py-5 bg-cream">
+      <div class="container py-4">
+        <h2 class="mb-5 text-center section-title">Most Ordered</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-4 col-md-6">
+            <div class="card border-0 bg-transparent h-100">
+              <img
+                src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=1937&auto=format&fit=crop"
+                class="card-img-top rounded-4 mb-3"
+                style="height: 300px; object-fit: cover"
+                alt="Pistachio Matcha"
+              />
+              <div class="card-body px-0">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h3 class="h4 fw-bold mb-0">Pistachio Matcha</h3>
+                  <span class="badge bg-black text-white">$8.50</span>
+                </div>
+                <p class="text-secondary">
+                  Ceremonial-grade matcha, pistachio syrup, and milk.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card border-0 bg-transparent h-100">
+              <img
+                src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=2000&auto=format&fit=crop"
+                class="card-img-top rounded-4 mb-3"
+                style="height: 300px; object-fit: cover"
+                alt="Biscoff Latte"
+              />
+              <div class="card-body px-0">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h3 class="h4 fw-bold mb-0">Biscoff Latte</h3>
+                  <span class="badge bg-black text-white">$7.50</span>
+                </div>
+                <p class="text-secondary">
+                  Espresso with steamed milk, lightly sweetened with Biscoff
+                  cookie spread and foam.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card border-0 bg-transparent h-100">
+              <img
+                src="https://images.unsplash.com/photo-1594435732230-c3d5e2190896?q=80&w=2000&auto=format&fit=crop"
+                class="card-img-top rounded-4 mb-3"
+                style="height: 300px; object-fit: cover"
+                alt="Nutella Latte"
+              />
+              <div class="card-body px-0">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h3 class="h4 fw-bold mb-0">Hazelnut Nutella</h3>
+                  <span class="badge bg-black text-white">$7.75</span>
+                </div>
+                <p class="text-secondary">
+                  Espresso, steamed milk, Nutella, and hazelnut syrup topped
+                  with foam.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-white">
+      <div class="container py-4">
+        <div class="row mb-5" id="brew">
+          <div class="col-12 mb-4">
+            <h3
+              class="text-gold text-uppercase letter-spacing-2 border-bottom border-dark pb-3"
+            >
+              Brew Menu
+            </h3>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Stories Double</h5>
+                <span class="fw-bold">$7.50</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Two shots of rich, intense espresso. Robust and invigorating.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Salted Caramel Latte</h5>
+                <span class="fw-bold">$7.25</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Creamy caramel and espresso with steamed milk, lightly salted.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Dulce De Leche Latte</h5>
+                <span class="fw-bold">$7.50</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Espresso with steamed milk and a touch of sweet caramel sauce.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Pistachio Espresso</h5>
+                <span class="fw-bold">$8.00</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Espresso with a chocolate sauce rim and crushed pistachios.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Mocha White Latte</h5>
+                <span class="fw-bold">$7.50</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Espresso combined with white chocolate sauce and steamed milk.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Cappuccino</h5>
+                <span class="fw-bold">$5.75</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Espresso with steamed milk and a layer of foam.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Iced Americano</h5>
+                <span class="fw-bold">$6.50</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Double shot of espresso mixed with water and served over ice.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Adani Chai</h5>
+                <span class="fw-bold">$6.50</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Black tea brewed with milk and a blend of traditional Indian
+                spices.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Hot Cocoa</h5>
+                <span class="fw-bold">$5.00</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Steamed milk blended with rich cocoa powder and whipped cream.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Standard Espresso</h5>
+                <span class="fw-bold">$4.25</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Rich, flavorful cup of espresso brewed to perfection.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-5">
+          <div class="col-lg-6 mb-5 mb-lg-0" id="matcha">
+            <h3
+              class="text-gold text-uppercase letter-spacing-2 border-bottom border-dark pb-3 mb-4"
+            >
+              Matcha Bar
+            </h3>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Strawberry Matcha</h5>
+                <span class="fw-bold">$8.00</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Fresh strawberries, matcha powder, and milk.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Coconut Matcha</h5>
+                <span class="fw-bold">$8.00</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Coconut water typically blended with premium matcha powder.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Mango Matcha</h5>
+                <span class="fw-bold">$8.00</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Matcha and mango blended with milk. Sweet and earthy.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Vanilla Matcha</h5>
+                <span class="fw-bold">$8.00</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Vanilla base blended with matcha powder.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Traditional Matcha</h5>
+                <span class="fw-bold">$7.50</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Traditional matcha powder whisked with hot water.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-6" id="refreshers">
+            <h3
+              class="text-gold text-uppercase letter-spacing-2 border-bottom border-dark pb-3 mb-4"
+            >
+              Signature Refreshers
+            </h3>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Dragon Fruit</h5>
+                <span class="fw-bold">$6.50</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Dragon fruit juice combined with fresh fruit juices.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Kiwi Refresher</h5>
+                <span class="fw-bold">$6.50</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Fresh kiwi juice blended with other fruit juices.
+              </p>
+            </div>
+
+            <div class="menu-item mb-4">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <h5 class="fw-bold mb-1">Pink Fruit</h5>
+                <span class="fw-bold">$6.50</span>
+              </div>
+              <p class="text-muted small mb-0">
+                Refreshing blend including berries and tropical fruits.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5" id="pastries">
+          <div class="col-12 text-center mb-5">
+            <h3 class="text-gold text-uppercase letter-spacing-2">
+              Pastries & Sweets
+            </h3>
+            <p class="text-muted">Freshly baked. Viral treats.</p>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <div
+              class="border p-4 h-100 bg-cream d-flex flex-column justify-content-center"
+            >
+              <h4 class="fw-bold">Dubai Chocolate Bar</h4>
+              <p class="text-muted mb-2">
+                Flaky pastry dough filled with rich chocolate and pistachio
+                knafeh.
+              </p>
+              <span class="fw-bold fs-5 text-gold">$14.00</span>
+            </div>
+          </div>
+          <div class="col-md-6 mb-4">
+            <div
+              class="border p-4 h-100 bg-cream d-flex flex-column justify-content-center"
+            >
+              <h4 class="fw-bold">Dubai Chocolate Cup</h4>
+              <p class="text-muted mb-2">
+                Rich chocolate cup filled with creamy chocolate mousse and
+                shavings.
+              </p>
+              <span class="fw-bold fs-5 text-gold">$15.00</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-lg-3 mb-4">
+            <div class="border-bottom pb-3">
+              <h5 class="fw-bold mb-1">Baklava</h5>
+              <p class="text-muted small mb-1">
+                Flaky pastry filled with nuts & honey.
+              </p>
+              <span class="text-gold fw-bold">$9.00</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-lg-3 mb-4">
+            <div class="border-bottom pb-3">
+              <h5 class="fw-bold mb-1">Butter Croissant</h5>
+              <p class="text-muted small mb-1">
+                Light and airy with rich butter flavor.
+              </p>
+              <span class="text-gold fw-bold">$12.00</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-lg-3 mb-4">
+            <div class="border-bottom pb-3">
+              <h5 class="fw-bold mb-1">Chocolate Croissant</h5>
+              <p class="text-muted small mb-1">
+                Buttery croissant filled with melted chocolate.
+              </p>
+              <span class="text-gold fw-bold">$6.00</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-lg-3 mb-4">
+            <div class="border-bottom pb-3">
+              <h5 class="fw-bold mb-1">Cinnamon Roll</h5>
+              <p class="text-muted small mb-1">
+                Soft dough with cream cheese frosting.
+              </p>
+              <span class="text-gold fw-bold">$6.00</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-lg-3 mb-4">
+            <div class="border-bottom pb-3">
+              <h5 class="fw-bold mb-1">Chocolate Cake</h5>
+              <p class="text-muted small mb-1">
+                Rich layers with chocolate flakes.
+              </p>
+              <span class="text-gold fw-bold">$7.00</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-lg-3 mb-4">
+            <div class="border-bottom pb-3">
+              <h5 class="fw-bold mb-1">Carrot Cake</h5>
+              <p class="text-muted small mb-1">
+                Moist cake with cream cheese frosting.
+              </p>
+              <span class="text-gold fw-bold">$7.00</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-lg-3 mb-4">
+            <div class="border-bottom pb-3">
+              <h5 class="fw-bold mb-1">The Brookie</h5>
+              <p class="text-muted small mb-1">
+                Fudge brownie base topped with cookie.
+              </p>
+              <span class="text-gold fw-bold">$5.00</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-lg-3 mb-4">
+            <div class="border-bottom pb-3">
+              <h5 class="fw-bold mb-1">Home Muffin</h5>
+              <p class="text-muted small mb-1">
+                Blueberry, Banana Nut, or Chocolate.
+              </p>
+              <span class="text-gold fw-bold">$5.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="location" class="bg-black text-white pt-5">
+      <div class="container py-5">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <h3 class="mb-4" style="font-family: 'Playfair Display', serif">
+              Stories.
+            </h3>
+            <p class="text-secondary">
+              We focus on the essentials: high-quality beans, precise
+              extraction, and an environment free of distraction.
+            </p>
+            <div class="d-flex gap-3 mt-4">
+              <a href="#" class="text-white footer-social-icon"
+                ><i class="bi bi-instagram fs-5"></i
+              ></a>
+              <a href="#" class="text-white footer-social-icon"
+                ><i class="bi bi-tiktok fs-5"></i
+              ></a>
+              <a href="#" class="text-white footer-social-icon"
+                ><i class="bi bi-yelp fs-5"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <h5 class="text-gold mb-3">Visit Us</h5>
+            <div class="mb-4">
+              <p class="mb-1 fw-bold text-white">Address:</p>
+              <p class="text-secondary">
+                13563 Telegraph Rd<br />
+                Whittier, CA 90605
+              </p>
+            </div>
+
+            <div class="d-flex gap-2">
+              <a
+                href="https://maps.apple.com/?q=13563+Telegraph+Rd,+Whittier,+CA+90605"
+                target="_blank"
+                class="btn btn-outline-light rounded-pill btn-sm"
+              >
+                <i class="bi bi-apple me-1"></i> Apple Maps
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Stories+Cafe+Whittier+Telegraph+Rd"
+                target="_blank"
+                class="btn btn-outline-light rounded-pill btn-sm"
+              >
+                <i class="bi bi-google me-1"></i> Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <h5 class="text-gold mb-3">Hours</h5>
+            <ul class="list-unstyled text-secondary">
+              <li
+                class="d-flex justify-content-between border-bottom border-secondary pb-2 mb-2"
+              >
+                <span>Mon - Sat</span>
+                <span class="text-white">7:00 AM - 8:00 PM</span>
+              </li>
+              <li class="d-flex justify-content-between pb-2 mb-2">
+                <span>Sunday</span>
+                <span class="text-white">8:00 AM - 7:30 PM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="text-center py-3 border-top border-secondary text-secondary small"
+      >
+        <p class="mb-0">© 2026 Stories Cafe. All rights reserved.</p>
+        <div class="mt-2">
+          <a href="#" class="text-secondary text-decoration-none me-3"
+            >Privacy</a
+          >
+          <a href="#" class="text-secondary text-decoration-none">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
